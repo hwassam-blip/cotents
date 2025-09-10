@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025학년도 선택과목 길라잡이</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <h1 class="text-4xl md:text-5xl font-bold text-blue-600 mb-2">2025학년도 선택과목 길라잡이</h1>
+            <p class="text-lg text-gray-600">여러분의 성공적인 대입을 위한 현명한 첫걸음</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="bg-white p-6 rounded-2xl shadow-lg">
+            
+            <!-- Tabs Navigation -->
+            <div class="border-b border-gray-200 mb-6">
+                <nav class="flex flex-wrap -mb-px" aria-label="Tabs">
+                    <button class="tab-btn active text-blue-600 border-blue-600 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm md:text-base mr-4" onclick="openTab(event, 'tab1')">
+                        STEP 1. 고교학점제 이해하기
+                    </button>
+                    <button class="tab-btn text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm md:text-base mr-4" onclick="openTab(event, 'tab2')">
+                        STEP 2. 나에게 맞는 과목 선택
+                    </button>
+                    <button class="tab-btn text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm md:text-base" onclick="openTab(event, 'tab3')">
+                        STEP 3. 대입 정보 핵심 체크
+                    </button>
+                </nav>
+            </div>
+
+            <!-- Tab Content -->
+            <div>
+                <!-- Tab 1: 고교학점제 -->
+                <div id="tab1" class="tab-content active">
+                    <h2 class="text-2xl font-bold mb-4 text-gray-800">고교학점제, 이것만은 꼭 알자!</h2>
+                    <div class="space-y-6">
+                        <div class="p-5 bg-blue-50 rounded-lg border border-blue-200">
+                            <h3 class="font-bold text-lg text-blue-700 mb-2">고교학점제란?</h3>
+                            <p>학생이 자신의 진로와 적성에 따라 과목을 직접 선택하고, 정해진 기준을 통과하면 학점을 취득해 졸업하는 제도입니다. 마치 대학생처럼 자신만의 시간표를 만들어가는 과정이죠.</p>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="p-5 bg-green-50 rounded-lg border border-green-200">
+                                <h3 class="font-bold text-lg text-green-700 mb-2">졸업 요건 🎓</h3>
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li><strong>총 이수 학점:</strong> 3년간 <span class="font-bold">192학점</span> 이상</li>
+                                    <li><strong>교과:</strong> 174학점</li>
+                                    <li><strong>창의적 체험활동:</strong> 18학점</li>
+                                    <li><strong>출석:</strong> 학년별 수업일수의 2/3 이상 출석</li>
+                                </ul>
+                            </div>
+                            <div class="p-5 bg-yellow-50 rounded-lg border border-yellow-200">
+                                <h3 class="font-bold text-lg text-yellow-700 mb-2">과목 이수 기준 ✅</h3>
+                                <p>아래 두 가지 조건을 모두 충족해야 학점을 취득할 수 있어요.</p>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li><strong>출석률:</strong> 수업 횟수의 2/3 이상 참여</li>
+                                    <li><strong>학업 성취율:</strong> 40% 이상</li>
+                                </ul>
+                                 <p class="text-sm mt-2 text-gray-600">*기준 미도달 시 보충 지도를 통해 이수 기회가 주어집니다.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-5 bg-purple-50 rounded-lg border border-purple-200">
+                            <h3 class="font-bold text-lg text-purple-700 mb-2">성적 평가는 어떻게?</h3>
+                            <p>2025학년도 입학생부터 대부분의 선택과목 성적은 <strong class="text-purple-800">절대평가(A-E)</strong>와 <strong class="text-purple-800">상대평가(5등급제)</strong>가 함께 표기됩니다. 경쟁보다는 자신의 성장을 중심으로 평가받게 됩니다.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: 과목 선택 -->
+                <div id="tab2" class="tab-content">
+                    <h2 class="text-2xl font-bold mb-4 text-gray-800">나에게 맞는 과목, 어떻게 찾을까?</h2>
+                    <div class="space-y-4">
+                        <!-- Accordion Item 1 -->
+                        <div class="border border-gray-200 rounded-lg">
+                            <button class="accordion-btn w-full text-left p-4 bg-gray-100 hover:bg-gray-200 focus:outline-none flex justify-between items-center transition">
+                                <span class="font-bold text-lg">1단계: 나를 알기 (자기 이해)</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="accordion-content p-4 border-t border-gray-200 bg-white">
+                                <p class="mb-2">과목 선택의 첫걸음은 '나'를 아는 것입니다. 내가 무엇을 좋아하고, 어떤 것에 흥미를 느끼며, 무엇을 잘하는지 생각해보세요.</p>
+                                <ul class="list-disc list-inside space-y-1 text-gray-700">
+                                    <li><strong>흥미와 적성:</strong> 어떤 활동을 할 때 가장 즐거운가요? 어떤 과목이 재미있나요?</li>
+                                    <li><strong>강점과 약점:</strong> 나의 장점은 무엇인가요? 보완하고 싶은 점은 무엇인가요?</li>
+                                    <li><strong>진로 가치:</strong> 직업을 통해 무엇을 얻고 싶나요? (안정성, 성취감, 사회적 인정 등)</li>
+                                </ul>
+                                <p class="mt-3 text-sm">💡 <a href="https://www.career.go.kr" target="_blank" class="text-blue-600 hover:underline font-semibold">커리어넷</a>과 같은 진로 사이트에서 심리검사를 해보는 것도 좋은 방법입니다.</p>
+                            </div>
+                        </div>
+
+                        <!-- Accordion Item 2 -->
+                        <div class="border border-gray-200 rounded-lg">
+                            <button class="accordion-btn w-full text-left p-4 bg-gray-100 hover:bg-gray-200 focus:outline-none flex justify-between items-center transition">
+                                <span class="font-bold text-lg">2단계: 진로 탐색하기 (학과 및 직업)</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="accordion-content p-4 border-t border-gray-200 bg-white">
+                                <p class="mb-2">관심 분야와 관련된 학과와 직업 정보를 찾아보세요. 대학에서는 여러분이 지원하는 전공과 관련하여 어떤 과목을 이수했는지 주의 깊게 살펴봅니다.</p>
+                                <ul class="list-disc list-inside space-y-1 text-gray-700">
+                                    <li>관심 학과에서 무엇을 배우는지, 졸업 후 진로는 어떤지 알아보세요.</li>
+                                    <li>대학 입학처 홈페이지에서 '전공 안내'나 '권장 과목' 정보를 확인하세요.</li>
+                                    <li>과목 선택은 여러분의 '진로 역량'을 보여주는 중요한 지표가 됩니다.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Accordion Item 3 -->
+                        <div class="border border-gray-200 rounded-lg">
+                            <button class="accordion-btn w-full text-left p-4 bg-gray-100 hover:bg-gray-200 focus:outline-none flex justify-between items-center transition">
+                                <span class="font-bold text-lg">3단계: 과목 정보 확인하기 (과목 종류)</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="accordion-content p-4 border-t border-gray-200 bg-white">
+                                <p class="mb-2">고등학교 과목은 크게 4가지로 나뉩니다.</p>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div class="p-3 bg-gray-50 rounded"><strong>공통과목:</strong> 1학년 때 주로 배우는 필수 과목 (예: 공통국어, 공통수학)</div>
+                                    <div class="p-3 bg-gray-50 rounded"><strong>일반선택:</strong> 교과별 학문의 기본을 배우는 과목 (예: 문학, 미적분Ⅰ, 화학)</div>
+                                    <div class="p-3 bg-gray-50 rounded"><strong>진로선택:</strong> 진로와 연계된 심화 학습 과목 (예: 심화 영어, 화학 반응의 세계)</div>
+                                    <div class="p-3 bg-gray-50 rounded"><strong>융합선택:</strong> 교과 간 융합 주제를 배우는 과목 (예: 독서 토론과 글쓰기, 융합과학 탐구)</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Accordion Item 4 -->
+                        <div class="border border-gray-200 rounded-lg">
+                            <button class="accordion-btn w-full text-left p-4 bg-gray-100 hover:bg-gray-200 focus:outline-none flex justify-between items-center transition">
+                                <span class="font-bold text-lg">4단계: 나만의 교육과정 만들기 (3개년 계획)</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="accordion-content p-4 border-t border-gray-200 bg-white">
+                               <p class="mb-2">학교 교육과정 편성표를 보며 3년간 배울 과목을 계획해보세요.</p>
+                               <ul class="list-disc list-inside space-y-1 text-gray-700">
+                                   <li>학교 지정 과목과 내가 선택할 수 있는 과목을 구분해서 확인하세요.</li>
+                                   <li>선택 과목은 '선택군' 안에서 정해진 개수만큼 고르게 됩니다.</li>
+                                   <li><strong>중요!</strong> 과목 선택이 어렵다면 반드시 담임 선생님, 진로 선생님과 상담하세요.</li>
+                                   <li>우리 학교에 없는 과목은 <strong class="text-blue-600">공동교육과정</strong>이나 <strong class="text-blue-600">경남온라인학교</strong>를 통해 수강할 수 있습니다.</li>
+                               </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 3: 대입 정보 -->
+                <div id="tab3" class="tab-content">
+                    <h2 class="text-2xl font-bold mb-4 text-gray-800">대입 정보 핵심 체크</h2>
+                    <div class="space-y-6">
+                        <div class="p-5 bg-indigo-50 rounded-lg border border-indigo-200">
+                            <h3 class="font-bold text-lg text-indigo-700 mb-2">학생부 위주 전형의 평가 요소</h3>
+                            <p class="mb-3">대학에서는 학교생활기록부를 통해 크게 세 가지 역량을 종합적으로 평가합니다. 여러분의 과목 선택과 활동이 이 역량들을 잘 보여줄 수 있도록 구성하는 것이 중요해요.</p>
+                            <div class="grid md:grid-cols-3 gap-4 text-center">
+                                <div class="p-4 bg-white rounded-lg shadow-sm">
+                                    <h4 class="font-bold text-indigo-800">학업 역량</h4>
+                                    <p class="text-sm text-gray-600">성실한 수업 참여, 학업 성취도, 탐구 활동</p>
+                                </div>
+                                <div class="p-4 bg-white rounded-lg shadow-sm">
+                                    <h4 class="font-bold text-indigo-800">진로 역량</h4>
+                                    <p class="text-sm text-gray-600">전공 관련 과목 이수, 진로 탐색 경험</p>
+                                </div>
+                                <div class="p-4 bg-white rounded-lg shadow-sm">
+                                    <h4 class="font-bold text-indigo-800">공동체 역량</h4>
+                                    <p class="text-sm text-gray-600">협업 능력, 나눔과 배려, 리더십</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-5 bg-teal-50 rounded-lg border border-teal-200">
+                            <h3 class="font-bold text-lg text-teal-700 mb-2">대학별 권장 과목 확인하기</h3>
+                            <p>주요 대학들은 모집 단위별로 고등학교 때 이수했으면 하는 '권장 과목'을 안내하고 있습니다. 이는 필수 사항은 아니지만, 해당 전공에 대한 관심과 준비도를 보여주는 좋은 지표가 됩니다.</p>
+                            <p class="mt-2 text-sm"><strong>예시) 서울대학교 자연과학대학 수리과학부</strong></p>
+                            <ul class="list-disc list-inside mt-1 text-sm text-gray-700">
+                                <li><strong>핵심 권장과목:</strong> 미적분, 확률과 통계, 기하</li>
+                            </ul>
+                            <p class="mt-3 text-sm">💡 지원하려는 대학의 입학처 홈페이지에서 최신 정보를 꼭 확인하세요!</p>
+                        </div>
+
+                        <div class="p-5 bg-rose-50 rounded-lg border border-rose-200">
+                            <h3 class="font-bold text-lg text-rose-700 mb-2">2028학년도 수능 개편 (현재 고1 해당)</h3>
+                             <p>2028학년도 대입부터 대학수학능력시험(수능)이 개편됩니다.</p>
+                             <ul class="list-disc list-inside mt-2 space-y-1">
+                                <li>국어, 수학, 영어, 한국사, 탐구 영역으로 구성</li>
+                                <li><strong>탐구 영역:</strong> 모든 수험생이 <span class="font-bold">'통합사회'와 '통합과학'</span>에 응시 (문·이과 구분 폐지)</li>
+                                <li>내신은 기존 9등급제에서 5등급제로 변경</li>
+                             </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+        
+        <!-- Footer -->
+        <footer class="text-center mt-10">
+            <h3 class="font-bold text-xl mb-4 text-gray-700">유용한 진로/진학 정보 사이트</h3>
+            <div class="flex justify-center items-center flex-wrap gap-4">
+                <a href="https://www.adiga.kr" target="_blank" class="text-blue-600 hover:underline">대입정보포털 어디가</a>
+                <span class="text-gray-300">|</span>
+                <a href="https://jinhak.gne.go.kr" target="_blank" class="text-blue-600 hover:underline">경남대입정보센터</a>
+                <span class="text-gray-300">|</span>
+                <a href="https://www.career.go.kr" target="_blank" class="text-blue-600 hover:underline">커리어넷</a>
+                 <span class="text-gray-300">|</span>
+                <a href="https://www.work.go.kr/seekWanted/jobStdMenu.do?site=24" target="_blank" class="text-blue-600 hover:underline">고용24(워크넷)</a>
+            </div>
+             <p class="text-sm text-gray-500 mt-6">경상남도교육청 '2025 선택과목 뭐하지!' 자료를 바탕으로 제작되었습니다.</p>
+        </footer>
+    </div>
+
+    <script>
+        const tabButtons = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        function openTab(event, tabId) {
+            tabContents.forEach(content => {
+                content.classList.remove('active');
+            });
+            tabButtons.forEach(btn => {
+                btn.classList.remove('active', 'text-blue-600', 'border-blue-600');
+                btn.classList.add('text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300');
+            });
+            document.getElementById(tabId).classList.add('active');
+            event.currentTarget.classList.add('active', 'text-blue-600', 'border-blue-600');
+            event.currentTarget.classList.remove('text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300');
+        }
+
+        const accordionButtons = document.querySelectorAll('.accordion-btn');
+        accordionButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('svg');
+                
+                // Close other accordions
+                accordionButtons.forEach(otherButton => {
+                    if (otherButton !== button) {
+                        otherButton.nextElementSibling.style.maxHeight = null;
+                        otherButton.querySelector('svg').classList.remove('rotate-180');
+                    }
+                });
+
+                // Toggle current accordion
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    icon.classList.remove('rotate-180');
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    icon.classList.add('rotate-180');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
